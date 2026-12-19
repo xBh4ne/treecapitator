@@ -1,6 +1,6 @@
 # TreeCapitator
 
-TreeCapitator is a Fabric server-side mod for Minecraft 26.3. When a player breaks a wooden log
+TreeCapitator is a Fabric server-side mod for Minecraft 26.4.1. When a player breaks a wooden log
 trunk with an axe, the connected tree is felled. The remaining trunk blocks are removed, the
 vanilla loot tables are respected, and the axe consumes durability for every additional log.
 
@@ -9,14 +9,14 @@ structure instead of leaving floating caps behind.
 
 ## Requirements
 
-- Minecraft 26.3
+- Minecraft 26.4.1
 - Fabric Loader 0.20.1
-- Fabric API 0.165.2 or newer
+- Fabric API 0.170.0+26.4.1 or newer
 - Java 25
 
 ## Installation
 
-1. Place `treecapitator-1.0.0.jar` into the `mods` folder of a Fabric server.
+1. Place `treecapitator-1.1.0.jar` into the `mods` folder of a Fabric server.
 2. Start the server once. The default configuration is created at
    `config/treecapitator.properties`.
 3. Restart the server if an existing configuration file is present.
